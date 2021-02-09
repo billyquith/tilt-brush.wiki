@@ -1,15 +1,39 @@
 ## Hierarchy
 
+
+
 - `BaseBrushScript`
-  - `BlocksBrushScript` - purely exists to provide a vertex layout.
-
+  - `BlocksBrushScript` purely exists to provide a vertex layout.
+  - `EnvironmentBrushScript` purely exists to provide a vertex layout.
+  - `PbrBrushScript` purely exists to provide a vertex layout.
   - `GeometryBrush`
-
-  - `TubeBrush`
-    - `BubbleWandBrush`
-
-  - `ParentBrush`
+    - `FlatGeometryBrush`
+    - `HullBrush`
+    - `MidpointPlusLifetimeSprayBrush`
+    - `GeniusParticlesBrush` - camera aligned particles.    
+    - `PrintableBrush`
+    - `SliceBrush` gives each control point a quad whose normal is the direction of motion.
+    - `SprayBrush`
+    - `Square3DPrintBrush` generates a manifold, 3D printable "tube" with a rounded 
+      square cross section.
+    - `SquareBrush`
+    - `TetraBrush`
+    - `ThickGeometryBrush`
+    - `TubeBrush`
+      - `BubbleWandBrush`
+  - `QuadStripBrush` - base class of brushes that draw flat ribbons of connected quads.
+    - `QuadStripBrushDistanceUV`
+    - `QuadStripBrushStretchUV`
+    - `QuadStripUnitizedUVBrush`
+  - `ParentBrush`  
     - `CandyCane`
+    - `HolidayTree`
+    - `PlaitBrush`
+    - `SnowflakeBrush` illustrates 6-fold symmetry.
+- `MasterBrush` holds geometry in progress.  It's used for both active stroke and the
+  preview stroke, and handles decay of preview brush for certain brush types.  Typical
+  use would push the geometry here down to the Unity mesh every frame. `ActiveStroke` 
+  would be a better name.
 
 ## Notes on brushes.
 
