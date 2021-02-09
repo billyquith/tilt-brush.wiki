@@ -1,6 +1,15 @@
 ## Hierarchy
 
 - `BaseBrushScript`
+  - `BlocksBrushScript` - purely exists to provide a vertex layout.
+
+  - `GeometryBrush`
+
+  - `TubeBrush`
+    - `BubbleWandBrush`
+
+  - `ParentBrush`
+    - `CandyCane`
 
 ## Notes on brushes.
 
