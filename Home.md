@@ -1,3 +1,5 @@
+- [Brushes](Brushes)
+
 ## Geometry
 
 * Global transform helper: `App.ActiveCanvas.AsCanvas[your transform component] = your canvas-relative transform`
