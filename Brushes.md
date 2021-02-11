@@ -97,4 +97,6 @@ From `BaseBrushScript`:
 // translation and rotation do change.
 ```
 
+## User Brushes
 
+In your Open Brush folder there will be a folder called 'Brushes'. You can create subfolders in that folder for your own user brushes. There is a `Brush.cfg` jspn file in which you have to specify a name, a guid, and the brush it is a variant of. You can then also add in a new main and normal texture if you want.
