@@ -52,6 +52,8 @@ The `GeometryBrush` variant of the old "isolated quad" brushes is `SprayBrush`, 
 
 Dark Jeremy wrote `HullBrush` and that made the concept of "Knot" kind of weird. `ParentBrush` was an experiment
 
+The `BatchManager` was written because "1 `GameObject` per stroke" is obvs not scalable. So it's a way of taking a bunch of tiny meshes, all of the same material, and grouping them into larger meshes. The tiny meshes become a "`BatchSubset`" within a larger mesh "Batch", and a single material ("`BatchPool`") will have multiple meshes ("Batches") and the whole thing is orchestrated by `BatchManager`.
+
 ## Coordinate Systems
 
 From `BaseBrushScript`: 
