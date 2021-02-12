@@ -3,6 +3,8 @@
 ### Creation of rendering data from input
 
 - Input comes in from a user, makes its way to a pointer.
+  - A modal painting tool (e.g. `FreePaintTool`) processes user input and feeds it to the pointer.
+  - There may be multiple pointers depending on the drawing mode, e.g. symmetry.
 - The pointer deals with creating/finalizing `BaseBrushScript` instances. 
   - The pointer also deals with remembering which control points were used. This is a little gross though; see `UpdateLineFromObject`. The pointer assumes that the BBS will use a piece of input, and it's up to the BBS to tell it "I used new input to over-write the last quad/whatever" or "I used your input to create an all-new quad", which has implications for which control points the pointer keeps around. Lots of potential for off-by-one errors and so on.
 - Eventually the user lets go of the trigger, the `PointerScript` terminates the line, deals with off-by-one issues in its control point array, arranges for the geometry in the brush to be finalized into a `GameObject`/batch, for the control points to be finalized into a stroke, puts the stroke into the memory, and so on.
