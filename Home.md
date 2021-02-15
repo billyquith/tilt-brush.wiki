@@ -11,3 +11,6 @@
 - **Pressure** is user controlled adjustment to painting, e.g. trigger pull amount. Brush specific result.
 - **Room** is global space coordinate system workspace for pointers. See "Canvas". Suffix "`_PS`" may be applied.
 
+## Useful
+
+- [Platform dependent compilation in Unity](https://docs.unity.cn/2019.4/Documentation/Manual/PlatformDependentCompilation.html).
