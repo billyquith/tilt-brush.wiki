@@ -21,4 +21,5 @@
 
 - [Buckminster](https://github.com/pearswj/buckminster).
 - [Gradient Space](https://www.gradientspace.com/) - home of Geometry3Sharp.
+- [Human pose tracking from single camera](https://github.com/XinArkh/VNect).
 - [keijiro's effects](https://github.com/keijiro).
