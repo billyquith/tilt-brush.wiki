@@ -25,4 +25,5 @@ This wiki contains various information about [Tilt Brush](https://www.tiltbrush.
 - [Gradient Space](https://www.gradientspace.com/) - home of Geometry3Sharp.
 - [Human pose tracking from single camera](https://github.com/XinArkh/VNect).
 - [keijiro's effects](https://github.com/keijiro).
+- [Soundstage VR](https://github.com/googlearchive/soundstagevr) music composition. [Demo](https://www.youtube.com/watch?v=q0nibydjajQ).
 - [WebVR directory](https://webvr.directory/) - lots of interesting web VR projects.
