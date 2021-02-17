@@ -2,8 +2,9 @@ This wiki contains various information about [Tilt Brush](https://www.tiltbrush.
 
 ## Index
 
-- [Pseudo Code](PseudoCode).
 - About [Brushes](Brushes).
+- [Monoscopic Mode](MonoscopicMode)
+- [Pseudo Code](PseudoCode).
 
 ## Glossary
 
