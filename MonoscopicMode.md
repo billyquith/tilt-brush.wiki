@@ -7,5 +7,5 @@ Monoscopic mode is a non-VR mode that useful if you either do not have VR gear, 
   - `Ctrl` shows the reticle, which orients the drawing plane.
   - Hold right mouse button to move cursor back and forth.
 - `Space` resets the pointer.
-- 'Z' is undo. `X` is redo.
+- `Z` is undo. `X` is redo.
 - `S` is save. `L` is load.
