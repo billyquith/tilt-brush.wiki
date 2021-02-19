@@ -5,6 +5,7 @@ This wiki contains various information about [Tilt Brush](https://www.tiltbrush.
 - About [Brushes](Brushes).
 - [Monoscopic Mode](MonoscopicMode)
 - [Pseudo Code](PseudoCode).
+- Unity [Burst Compiler](BurstCompiler) info.
 
 ## Glossary
 
