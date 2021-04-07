@@ -1,5 +1,7 @@
 Monoscopic mode is a non-VR mode that useful if you either do not have VR gear, or if you perhaps have mobile VR gear which is difficult to debug. Monoscopic apps can be built from the Build Window. They can then be launched, and a debugger attached.
 
+*Note:* you must be using the *experimental* build for this otherwise the tool palettes won't appear and most of the keys won't work.
+
 ## Controls
 
 - Mouse moves pointer.
