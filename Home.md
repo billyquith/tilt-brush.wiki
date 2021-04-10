@@ -5,7 +5,7 @@ This wiki contains various information about [Tilt Brush](https://www.tiltbrush.
 - About [Brushes](Brushes).
 - [Monoscopic Mode](MonoscopicMode)
 - [Pseudo Code](PseudoCode).
-- UserInterface.
+- [GUI](UserInterface).
 - Unity [Burst Compiler](BurstCompiler) info.
 - Unity [XR Input](https://docs.unity3d.com/Manual/xr_input.html) manual.
   - [XR interaction toolkit](https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@1.0/manual/index.html) overview.
