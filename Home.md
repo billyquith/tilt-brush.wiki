@@ -28,6 +28,7 @@ This wiki contains various information about [Tilt Brush](https://www.tiltbrush.
 
 - [Buckminster](https://github.com/pearswj/buckminster).
 - [Gradient Space](https://www.gradientspace.com/) - home of Geometry3Sharp.
+- [HE_Mesh](https://github.com/wblut/HE_Mesh) a Java library for creating and manipulating polygonal meshes. Aimed primarily at Processing.
 - [Human pose tracking from single camera](https://github.com/XinArkh/VNect).
 - [keijiro's effects](https://github.com/keijiro).
 - [Soundstage VR](https://github.com/googlearchive/soundstagevr) music composition. [Demo](https://www.youtube.com/watch?v=q0nibydjajQ).
