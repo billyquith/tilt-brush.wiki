@@ -3,6 +3,7 @@ This wiki contains various information about [Tilt Brush](https://www.tiltbrush.
 ## Index
 
 - About [Brushes](Brushes).
+- [Building OpenBrush](BuildingOpenBrush).
 - [Monoscopic Mode](MonoscopicMode)
 - [Pseudo Code](PseudoCode).
 - [GUI](UserInterface).
